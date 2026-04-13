@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.so
+*.pt
+*.safetensors
+*.bin
+checkpoints/
+converted/
+.venv/

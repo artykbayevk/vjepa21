@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vjepa21"
+version = "0.1.0"
+description = "V-JEPA 2.1 video encoder for HuggingFace Transformers"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [{name = "artykbayevk"}]
+
+[project.urls]
+Homepage = "https://github.com/artykbayevk/vjepa21"
+Repository = "https://github.com/artykbayevk/vjepa21"
+Issues = "https://github.com/artykbayevk/vjepa21/issues"
+dependencies = [
+    "transformers>=4.40.0",
+    "torch>=2.0.0",
+    "torchvision",
+    "safetensors",
+]
+
+[project.optional-dependencies]
+video = ["decord", "opencv-python"]
+all = ["decord", "opencv-python", "accelerate"]
+
+[project.scripts]
+vjepa21-convert = "vjepa21.convert:main"
